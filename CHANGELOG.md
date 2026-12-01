@@ -2,6 +2,43 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.20] – 2026-12-01
+
+### Fixed
+- make TypeScript 7.0.2 installable (supersedes #182) (#184)
+
+### Changed
+- bump the dev-dependencies group with 4 updates (#190)
+- bump electron (#189)
+- bump express-rate-limit (#188)
+- Harden web conversion UX for in-flight processing and repeated actions (#124)
+- bump the dev-dependencies group with 4 updates (#187)
+- bump the production-dependencies group with 2 updates (#186)
+- Guard single-file download actions during active conversion (#122)
+- Use derived source names for markdown and ZIP downloads (#123)
+- override vulnerable minimatch to 11.0.6 (#185)
+- bump the production-dependencies group with 2 updates (#183)
+- bump electron (#181)
+- bump @babel/plugin-transform-modules-commonjs to 8.0.1 with @babel/core 8; CI/Docker on Node 22/24 (Babel 8 needs Node >=22.18) (#130)
+- bump electron from 42.11.16 to 45.2.0 (#128)
+- bump @types/node from 25.9.0 to 26.6.6 (#129)
+- bump the dev-dependencies group across 1 directory with 7 updates (#180)
+- bump the production-dependencies group across 1 directory with 3 updates (#179)
+- bump actions/setup-node from 6 to 7 (#131)
+- bump undici from 6.27.0 to 6.29.1 (#178)
+- bump handlebars from 4.7.9 to 4.7.10 (#177)
+- bump electron from 42.2.0 to 42.11.16 (#176)
+- bump ip-address from 10.2.0 to 10.7.5 (#174)
+- bump proxy-addr from 2.0.7 to 2.0.8 (#173)
+- bump body-parser from 2.2.2 to 2.4.0 (#172)
+- bump multer from 2.2.0 to 2.5.0 (#170)
+- bump fast-uri from 3.1.3 to 3.1.9 (#169)
+- bump qs from 6.15.3 to 6.17.1 (#168)
+- bump brace-expansion from 1.1.14 to 1.1.21 (#165)
+- bump js-yaml from 3.14.2 to 3.15.2 (#151)
+- bump @babel/core from 7.29.0 to 7.29.7 (#148)
+- bump @xmldom/xmldom from 0.8.13 to 0.8.15 (#146)
+
 ## [0.1.19] – 2026-08-01
 
 ### Fixed
