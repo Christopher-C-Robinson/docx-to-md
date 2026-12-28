@@ -41,7 +41,7 @@
     "turndown-plugin-gfm": "^1.0.2"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-transform-modules-commonjs": "^8.1.5",
     "@types/archiver": "^8.0.0",
     "@types/express": "^5.0.6",
