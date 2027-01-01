@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.21] – 2027-01-01
+
+### Changed
+- bump js-yaml from 3.15.2 to 3.15.3 (#204)
+- override glob 14.0.7 to 14.0.9 (alerts #210, #211) (#203)
+- override tar to 8.2.3 (alert #209) (#202)
+- override tar to 8.2.1 (alert #208) (#201)
+- override minimatch to 11.0.25 (alert #207) (#200)
+- bump @babel/core (#199)
+- override vulnerable tar to 8.1.12 (alerts #178-#202) (#198)
+- bump the dev-dependencies group with 4 updates (#197)
+- bump the production-dependencies group with 2 updates (#196)
+- bump the dev-dependencies group with 2 updates (#195)
+- bump the dev-dependencies group with 4 updates (#194)
+- bump cross-spawn to 7.1.2 and tar to 7.5.24
+- override vulnerable minimatch to 11.0.10 and glob 13 to 14.0.7
+
 ## [0.1.20] – 2026-12-01
 
 ### Fixed
